@@ -2,3 +2,7 @@ fiveserver.config.js
 docker-build.sh
 docker/Dockerfile
 README.md
+.git
+.github
+.gitlab-ci.yml
+.ci

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title id="title">耄耋的图书馆</title>
+  <rect width="96" height="96" rx="22" fill="#28271e"/>
+  <rect x="5" y="5" width="86" height="86" rx="17" fill="none" stroke="#f1d19b" opacity=".22"/>
+  <g fill="none" stroke="#f1d19b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M48 39c-8-8-17-10-27-8v33c10-2 19 0 27 8 8-8 17-10 27-8V31c-10-2-19 0-27 8Zm0 0v33"/>
+      <path d="M28 42c5 0 9 1 13 4m-13 5c5 0 9 1 13 4m14-9c4-3 8-4 13-4m-13 13c4-3 8-4 13-4"/>
+      <path d="M58 32V21h9v10l-4-3-5 4Z" stroke="#aed181"/>
+  </g>
+</svg>
